@@ -1863,3 +1863,73 @@ input, textarea, select {
         gap: 0.5rem;
     }
 }
+/* ==========================================
+   EXPERIENCE SECTION
+   ========================================== */
+.experience-section {
+    background: #080808;
+}
+
+.experience-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.experience-card {
+    border: 3px solid var(--comic-border);
+    background: var(--comic-dark);
+    padding: 2rem;
+    position: relative;
+}
+
+.experience-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--comic-cyan);
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+}
+
+.experience-title {
+    margin: 0 0 1rem;
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    letter-spacing: 0.04em;
+}
+
+.experience-copy {
+    margin: 0;
+    color: rgba(255,255,255,0.68);
+    font-family: var(--font-body);
+    line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+    .experience-list {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-meta {
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+}
+
+.experience-link {
+    display: inline-block;
+    margin-top: 1.25rem;
+    color: var(--comic-cyan);
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+}
+
+.experience-link:hover {
+    color: var(--comic-yellow);
+}
